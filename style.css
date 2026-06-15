@@ -1,0 +1,144 @@
+/*
+  You don't need to touch this file to complete the assignment!
+  Unless you want to add styles and make it look more beautiful.
+*/
+
+/*
+  Some colors you may find useful:
+  #115ff4
+  #060ce9
+  #28a200
+  #8d2ab5
+  #74119c
+*/
+
+.disabled
+{
+  display: none;
+}
+
+.viewed
+{
+  text-decoration: line-through;
+}
+.disabled { display: none !important; }
+
+body {
+  margin: 0;
+  padding: 28px;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: radial-gradient(circle at top, #263cff, #050a5c 45%, #02021f);
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  font-size: 60px;
+  margin: 10px 0 20px;
+  color: #ffd700;
+  letter-spacing: 5px;
+  text-shadow: 0 0 18px #ffd700, 4px 4px 0 #000;
+}
+
+#play {
+  background: linear-gradient(180deg, #ffd700, #ff9800);
+  border: 0;
+  border-radius: 999px;
+  padding: 15px 38px;
+  font-size: 20px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,.45);
+}
+
+table {
+  margin: 30px auto;
+  width: 96%;
+  max-width: 1250px;
+  border-collapse: separate;
+  border-spacing: 12px;
+}
+
+th {
+  background: linear-gradient(180deg, #131f9c, #050b55);
+  color: #ffd700;
+  padding: 18px 10px;
+  border-radius: 14px;
+  text-transform: uppercase;
+  font-size: 16px;
+  box-shadow: inset 0 0 18px rgba(255,255,255,.12), 0 8px 18px rgba(0,0,0,.45);
+}
+
+td {
+  vertical-align: top;
+}
+
+.clue {
+  min-height: 95px;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #115ff4, #061d92);
+  color: #ffd700;
+  font-size: 34px;
+  font-weight: 900;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 9px 20px rgba(0,0,0,.45), inset 0 0 18px rgba(255,255,255,.12);
+  transition: transform .25s ease, background .25s ease, color .25s ease;
+}
+
+.clue:hover {
+  transform: translateY(-4px) scale(1.03);
+  background: linear-gradient(145deg, #8d2ab5, #74119c);
+  color: white;
+}
+
+.clue.question-card {
+  background: white;
+  color: #061d92;
+  font-size: 15px;
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.clue.answer-card {
+  background: linear-gradient(145deg, #28a200, #145c00);
+  color: white;
+  font-size: 17px;
+  line-height: 1.25;
+}
+
+.clue.viewed {
+  background: linear-gradient(145deg, #ffd700, #b8860b);
+  color: #111;
+  opacity: .85;
+}
+
+#active-clue {
+  margin: 25px auto;
+  max-width: 900px;
+  min-height: 70px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(0,0,0,.35);
+  border: 2px solid rgba(255,215,0,.7);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#spinner {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffd700;
+  font-size: 70px;
+  z-index: 999;
+}
